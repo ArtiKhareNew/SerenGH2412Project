@@ -7,3 +7,15 @@ packages:
   gitUrl: https://github.com/ArtiKhareNew
   gitUsername: ArtiKhareNew
   gitBranch: main
+- name: SubstractPublicSvcPackage
+  gitServerName: srcCtrl_shared_AzRepos_Arti
+  gitUrl: https://dev.azure.com/ArtiKhare/SubstractPublicSvcPackage/_git
+  gitUsername: ArtiKhare
+  gitBranch: main
+services:
+- serviceName: project.serengh2412.streaming.connections:EmbeddedMessaging
+  packages:
+  - name: SerenGH2412Project
+    version: "1.0"
+  - name: SubstractPublicSvcPackage
+    version: "3.0"
